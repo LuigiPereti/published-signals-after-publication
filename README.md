@@ -63,7 +63,9 @@ a weaker main outcome than the one obtained (it was too pessimistic), about a th
 that does not distinguish (as found).
 
 This is the ninth test run by the same researcher in the same session; the first eight belong to a separate pre-registered study
-of simple systematic trading rules, published separately by the same author.
+of simple systematic trading rules, [published separately](https://github.com/LuigiPereti/systematic-rules-preregistered) by the same author.
+The idea for this test came from a [review of public "AI trading" projects](https://github.com/LuigiPereti/ai-trading-evidence-review),
+also by the same author, which covers the project that provides the data.
 
 ## Method in brief
 
